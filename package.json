@@ -3,11 +3,13 @@
   "private": true,
   "version": "1.0.0",
   "description": "Juegos para practicar el vocabulario del curso de griego koiné",
+  "homepage": "https://rol123-m.github.io/koine-vocab-games/",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "react": "^18.3.1",
@@ -15,6 +17,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.4",
+    "gh-pages": "^6.3.0",
     "vite": "^5.4.11"
   }
 }
